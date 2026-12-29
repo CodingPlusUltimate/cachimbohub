@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import LegalNav from '../components/LegalNav.astro';
+import { LEGAL_DATE } from '../data/site';
+---
+<Base title="Términos de uso" description="Reglas básicas para usar CachimboHub.">
+  <div class="wrap page">
+    <h1 class="page-title">Términos de uso</h1>
+    <p class="page-lead">Reglas básicas para usar CachimboHub.</p>
+    <p class="updated">Última actualización: {LEGAL_DATE}</p>
+    <LegalNav active="terminos" />
+    <div class="prose">
+<h2>1. Qué es CachimboHub</h2>
+<p>CachimboHub es una plataforma independiente donde estudiantes de la Universidad de Lima comparten y encuentran material de estudio. No está afiliada a la Universidad de Lima.</p>
+<h2>2. Tu cuenta</h2>
+<p>Puedes registrarte con un correo personal o institucional, y debes confirmarlo. Eres responsable de tu contraseña y de lo que se haga con tu cuenta. Puedes eliminarla cuando quieras desde tu perfil.</p>
+<h2>3. Qué puedes subir</h2>
+<p>Solo material tuyo o que tengas permiso de compartir, y que cumpla las <a href="/reglas">Reglas de contenido</a>. Al subirlo, nos permites mostrarlo y ofrecerlo en descarga a otros usuarios dentro de CachimboHub.</p>
+<h2>4. Derechos de autor</h2>
+<p>Si eres autor o titular de un documento y quieres que se retire, escríbenos desde <a href="/reclamos">Reclamos y retiro de contenido</a>. Lo revisamos personalmente.</p>
+<h2>5. Moderación y reportes</h2>
+<p>Los aportes y los pedidos se revisan antes de publicarse. Cualquier persona con cuenta puede reportar un documento; un moderador lo revisa y puede mantenerlo, corregirlo o retirarlo. Si se retira, el autor ve el motivo en su sección Aportes. Si alguien incumple las reglas con frecuencia, un moderador puede suspender su cuenta; sus aportes se quedan publicados. La frase de presentación del perfil no se revisa antes de publicarse, pero un moderador puede editarla o quitarla.</p>
+<h2>6. Puntos, insignias y ranking</h2>
+<p>Son un reconocimiento dentro de la plataforma. No tienen valor económico y no se pueden canjear.</p>
+<h2>7. Cambios en estos términos</h2>
+<p>Podemos actualizar estos términos. La fecha de la última actualización aparece al inicio de esta página.</p>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Ingresar">
+  <div class="wrap">
+    <div class="auth">
+      <div class="auth-card">
+        <h1>Qué bueno verte de nuevo.</h1>
+        <p class="lead">Tu material de estudio te está esperando.</p>
+        <p class="form-note" role="note">El ingreso se activa en la siguiente etapa. Por ahora puedes ver los cursos sin cuenta.</p>
+        <form>
+          <fieldset disabled class="fieldset-reset">
+            <div class="field"><label for="correo">Correo electrónico</label><input id="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com"></div>
+            <div class="field gap-top"><label for="clave">Contraseña</label><input id="clave" type="password" autocomplete="current-password"></div>
+            <button class="btn btn-primary btn-block gap-top" type="submit">Ingresar</button>
+          </fieldset>
+        </form>
+        <p class="auth-alt">¿Aún no tienes cuenta? <a href="/crear-cuenta">Crear cuenta</a></p>
+      </div>
+    </div>
+  </div>
+</Base>

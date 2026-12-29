@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { cursos } from '../data/cursos';
+---
+<Base title="Cursos" active="cursos">
+  <div class="wrap page">
+    <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><span>Cursos generales</span></nav>
+    <h1 class="page-title">Cursos generales</h1>
+    <p class="page-lead">Elige un curso para ver su material. Puedes verlo sin cuenta.</p>
+    <ul class="grid-cursos grid-top">
+      {cursos.map((c) => (
+        <li><a class="curso-card" href={`/cursos/${c.slug}`}><strong>{c.nombre}</strong><span>Ver material</span></a></li>
+      ))}
+    </ul>
+  </div>
+</Base>

@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { cursos } from '../../data/cursos';
+export function getStaticPaths() {
+  return cursos.map((c) => ({ params: { slug: c.slug }, props: { curso: c } }));
+}
+const { curso } = Astro.props;
+---
+<Base title={curso.nombre} active="cursos" description={`Material de estudio de ${curso.nombre} compartido por estudiantes de la Universidad de Lima.`}>
+  <div class="wrap page">
+    <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/cursos">Cursos generales</a><span aria-hidden="true">/</span><span>{curso.nombre}</span></nav>
+    <p class="updated">Curso general</p>
+    <h1 class="page-title">{curso.nombre}</h1>
+    <p class="page-lead">0 documentos · 0 descargas</p>
+    <div class="empty empty-top">
+      <h2>Aún no hay material en este curso</h2>
+      <p>Cuando la comunidad empiece a subir resúmenes, prácticas y exámenes, los verás aquí.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/subir">Subir a este curso</a>
+        <a class="btn btn-outline" href="/pedir">Pedir material</a>
+      </div>
+    </div>
+  </div>
+</Base>

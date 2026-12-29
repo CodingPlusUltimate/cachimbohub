@@ -1,0 +1,50 @@
+---
+import Logo from './Logo.astro';
+const { active = '' } = Astro.props;
+const cur = (k: string) => (active === k ? 'page' : undefined);
+---
+<header class="site-header">
+  <div class="wrap">
+    <Logo />
+    <nav class="nav-desktop" aria-label="Navegación principal">
+      <a class="nav-link" href="/" aria-current={cur('inicio')}>Inicio</a>
+      <a class="nav-link" href="/cursos" aria-current={cur('cursos')}>Cursos</a>
+      <a class="nav-link" href="/comunidad" aria-current={cur('comunidad')}>Comunidad</a>
+      <span class="nav-link nav-soon">Encuentra tu profe <span class="badge-soon">Pronto</span></span>
+      <span class="nav-link nav-soon">Servicios <span class="badge-soon">Pronto</span></span>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-text" href="/ingresar">Ingresar</a>
+      <a class="btn btn-outline" href="/crear-cuenta">Crear cuenta</a>
+      <a class="btn btn-primary" href="/subir">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+        Subir material
+      </a>
+    </div>
+    <div class="header-mobile">
+      <a class="btn btn-text" href="/ingresar">Ingresar</a>
+      <details class="menu-m">
+        <summary aria-label="Abrir menú">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </summary>
+        <div class="menu-panel">
+          <a class="nav-link" href="/" aria-current={cur('inicio')}>Inicio</a>
+          <a class="nav-link" href="/cursos" aria-current={cur('cursos')}>Cursos</a>
+          <a class="nav-link" href="/comunidad" aria-current={cur('comunidad')}>Comunidad</a>
+          <span class="nav-link nav-soon">Encuentra tu profe <span class="badge-soon">Pronto</span></span>
+          <span class="nav-link nav-soon">Servicios <span class="badge-soon">Pronto</span></span>
+          <div class="menu-sep"></div>
+          <a class="btn btn-primary btn-block" href="/subir">Subir material</a>
+          <a class="btn btn-outline btn-block btn-gap" href="/crear-cuenta">Crear cuenta</a>
+          <div class="menu-sep"></div>
+          <div class="menu-legal">
+            <a href="/reglas">Reglas de contenido</a>
+            <a href="/terminos">Términos</a>
+            <a href="/privacidad">Privacidad</a>
+            <a href="/reclamos">Reclamos</a>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>

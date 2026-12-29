@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import LegalNav from '../components/LegalNav.astro';
+import { LEGAL_DATE, CLAIMS_EMAIL, CLAIMS_PHONE } from '../data/site';
+---
+<Base title="Reclamos y retiro de contenido" description="Si eres autor o tienes derechos sobre un documento publicado aquí, escríbenos y lo revisaremos personalmente.">
+  <div class="wrap page">
+    <h1 class="page-title">Reclamos y retiro de contenido</h1>
+    <p class="page-lead">Si eres autor o tienes derechos sobre un documento publicado aquí, escríbenos y lo revisaremos personalmente.</p>
+    <p class="updated">Última actualización: {LEGAL_DATE}</p>
+    <LegalNav active="reclamos" />
+    <div class="prose">
+<dl class="contact-card">
+<dt>Correo</dt><dd>{CLAIMS_EMAIL}</dd>
+<dt>Teléfono</dt><dd>{CLAIMS_PHONE}</dd>
+</dl>
+<h2>Qué incluir en tu mensaje</h2>
+<ol>
+<li>Tu nombre completo.</li>
+<li>El título o el enlace del documento.</li>
+<li>Cómo puedes comprobar que eres el autor o tienes los derechos.</li>
+</ol>
+    </div>
+  </div>
+</Base>

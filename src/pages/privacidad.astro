@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import LegalNav from '../components/LegalNav.astro';
+import { LEGAL_DATE } from '../data/site';
+---
+<Base title="Política de privacidad" description="Qué datos guardamos, para qué y cómo puedes controlarlos.">
+  <div class="wrap page">
+    <h1 class="page-title">Política de privacidad</h1>
+    <p class="page-lead">Qué datos guardamos, para qué y cómo puedes controlarlos.</p>
+    <p class="updated">Última actualización: {LEGAL_DATE}</p>
+    <LegalNav active="privacidad" />
+    <div class="prose">
+<h2>1. Qué datos guardamos</h2>
+<p>Tu correo, tu contraseña (protegida; nadie puede verla), tu nombre completo y apellidos, tu alias, tu facultad si decides indicarla, los documentos y pedidos que publicas, y tus puntos e insignias.</p>
+<h2>2. Qué ven las demás personas</h2>
+<p>Tu alias aparece en tus aportes y en tu perfil público, que puede ver cualquier persona, tenga cuenta o no. Ese perfil muestra tu alias, tu frase de presentación si la escribes, tus puntos, tus aportes aprobados y tus insignias; tu facultad solo se muestra si lo activas. Tu posición en el ranking solo la ves tú. Nunca mostramos tu correo, tu nombre completo ni tus aportes pendientes o no aceptados.</p>
+<h2>3. Para qué los usamos</h2>
+<ul>
+<li>Crear y proteger tu cuenta.</li>
+<li>Identificarte ante un reclamo o un problema con tu cuenta y, más adelante, verificar a quienes ofrezcan clases o servicios en CachimboHub. Tu nombre completo no se muestra a nadie.</li>
+<li>Mostrar tus aportes y calcular tus puntos, insignias y posición.</li>
+<li>Avisarte dentro de la página y enviarte el correo de confirmación.</li>
+</ul>
+<h2>4. Con quién los compartimos</h2>
+<p>No vendemos ni cedemos tus datos. Solo los comparten con nosotros los servicios técnicos necesarios para que la página funcione (alojamiento y envío de correos).</p>
+<h2>5. Cuánto tiempo los conservamos</h2>
+<p>Mientras tengas tu cuenta. Si la eliminas, borramos tus datos personales y tus pedidos de material. Tú decides si tus documentos se quedan publicados como «Usuario eliminado» o se eliminan también.</p>
+<h2>6. Tus derechos</h2>
+<p>Según la Ley 29733 de Protección de Datos Personales, puedes acceder a tus datos, corregirlos, cancelarlos y oponerte a su uso. Puedes hacerlo desde tu perfil (editar o eliminar tu cuenta) o escribiéndonos desde <a href="/reclamos">Reclamos y retiro de contenido</a>.</p>
+    </div>
+  </div>
+</Base>

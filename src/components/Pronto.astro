@@ -1,0 +1,14 @@
+---
+const { titulo, texto } = Astro.props;
+---
+<div class="wrap page">
+  <h1 class="page-title">{titulo}</h1>
+  <div class="empty">
+    <h2>Esta parte se abre en la siguiente etapa</h2>
+    <p>{texto}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/cursos">Ver los cursos</a>
+      <a class="btn btn-outline" href="/">Volver al inicio</a>
+    </div>
+  </div>
+</div>

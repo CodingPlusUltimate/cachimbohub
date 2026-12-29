@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import LegalNav from '../components/LegalNav.astro';
+import { LEGAL_DATE } from '../data/site';
+---
+<Base title="Reglas de contenido" description="Qué se puede subir a CachimboHub y qué pasa si no se cumple.">
+  <div class="wrap page">
+    <h1 class="page-title">Reglas de contenido</h1>
+    <p class="page-lead">Qué se puede subir a CachimboHub y qué pasa si no se cumple.</p>
+    <p class="updated">Última actualización: {LEGAL_DATE}</p>
+    <LegalNav active="reglas" />
+    <div class="prose">
+<h2>1. Qué sí puedes subir</h2>
+<ul>
+<li><span class="yes">Sí:</span> resúmenes, apuntes y mapas hechos por ti.</li>
+<li><span class="yes">Sí:</span> presentaciones y prácticas que tengas permiso de compartir.</li>
+<li><span class="yes">Sí:</span> exámenes de ciclos anteriores que sea legítimo compartir.</li>
+<li><span class="yes">Sí:</span> material en el curso y el ciclo correctos.</li>
+</ul>
+<h2>2. Qué no puedes subir</h2>
+<ul>
+<li><span class="no">No:</span> datos personales de otras personas (nombres completos, DNI, teléfonos, notas).</li>
+<li><span class="no">No:</span> contenido inapropiado u ofensivo.</li>
+<li><span class="no">No:</span> material de otros sin permiso, como libros completos o material de pago.</li>
+<li><span class="no">No:</span> archivos con información incorrecta o que no corresponden al curso.</li>
+<li><span class="no">No:</span> publicidad, spam o archivos con virus.</li>
+<li><span class="no">No:</span> datos personales u ofensas en tu frase de presentación. La frase no se revisa antes de publicarse, pero un moderador puede editarla o quitarla.</li>
+</ul>
+<h2>3. Qué pasa si no se cumplen</h2>
+<ol>
+<li>Todo aporte se revisa antes de publicarse.</li>
+<li>Si alguien reporta un documento, sigue visible hasta que un moderador lo revise.</li>
+<li>Si incumple las reglas, se retira y el autor ve el motivo en Aportes, con el estado «Retirado».</li>
+<li>Si alguien incumple las reglas con frecuencia, un moderador puede suspender su cuenta. Sus aportes se quedan publicados.</li>
+</ol>
+    </div>
+  </div>
+</Base>

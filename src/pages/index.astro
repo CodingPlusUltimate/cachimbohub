@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { destacados, cursos } from '../data/cursos';
+import { FACULTADES } from '../data/site';
+---
+<Base active="inicio">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="h-bienvenida">
+      <div class="hero-main">
+        <h1 id="h-bienvenida">Bienvenido a CachimboHub</h1>
+        <p>La comunidad de estudio de la Universidad de Lima.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/cursos">Ver los cursos</a>
+          <a class="btn btn-outline" href="/crear-cuenta">Crear cuenta</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="h-pedir">
+        <h2 id="h-pedir">¿No encuentras tu curso?</h2>
+        <p>Pídelo a la comunidad y alguien que ya lo llevó puede subirlo.</p>
+        <a class="btn" href="/pedir">Pedir un material</a>
+      </aside>
+    </section>
+
+    <section class="section" aria-labelledby="h-cursos">
+      <div class="section-head">
+        <h2 id="h-cursos">Cursos generales</h2>
+        <a href="/cursos">Ver los {cursos.length} cursos</a>
+      </div>
+      <ul class="chips" aria-label="Facultades">
+        {FACULTADES.map((f) => <li class="chip">{f}</li>)}
+      </ul>
+      <ul class="grid-cursos">
+        {destacados.map((c) => (
+          <li><a class="curso-card" href={`/cursos/${c.slug}`}><strong>{c.nombre}</strong><span>Ver material</span></a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="h-pronto">
+      <div class="section-head"><h2 id="h-pronto">Próximamente</h2></div>
+      <div class="soon-grid">
+        <div class="soon-card"><span class="badge-soon">Próximamente</span><h3>Encuentra tu profe</h3><p>Estudiantes que te ayudan a estudiar, gratis o con tarifa.</p></div>
+        <div class="soon-card"><span class="badge-soon">Próximamente</span><h3>Servicios</h3><p>Emprendimientos y servicios de estudiantes, verificados.</p></div>
+      </div>
+    </section>
+  </div>
+</Base>

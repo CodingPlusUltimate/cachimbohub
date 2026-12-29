@@ -1,0 +1,7 @@
+---
+const { active } = Astro.props;
+const items = [['terminos','Términos','/terminos'],['privacidad','Privacidad','/privacidad'],['reglas','Reglas de contenido','/reglas'],['reclamos','Reclamos','/reclamos']];
+---
+<nav class="legal-nav" aria-label="Información legal">
+  {items.map(([k,l,h]) => <a href={h} aria-current={active===k?'page':undefined}>{l}</a>)}
+</nav>

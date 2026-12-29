@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { FACULTADES } from '../data/site';
+---
+<Base title="Crear cuenta">
+  <div class="wrap">
+    <div class="auth">
+      <div class="auth-card">
+        <h1>Crea tu cuenta</h1>
+        <p class="lead">Es gratis y toma un minuto.</p>
+        <p class="form-note" role="note">El registro se activa en la siguiente etapa. Por ahora puedes ver los cursos sin cuenta.</p>
+        <form>
+          <fieldset disabled class="fieldset-reset">
+            <div class="field"><label for="nombre">Nombre completo y apellidos</label><input id="nombre" type="text" autocomplete="name"></div>
+            <div class="field gap-top"><label for="alias">Alias</label><input id="alias" type="text" autocomplete="nickname"><span class="hint">Es lo que se muestra en tus aportes. Tu nombre completo no se muestra.</span></div>
+            <div class="field gap-top"><label for="correo">Correo electrónico</label><input id="correo" type="email" autocomplete="email"><span class="hint">Te enviaremos un enlace para confirmar que es tuyo.</span></div>
+            <div class="field gap-top"><label for="clave">Contraseña</label><input id="clave" type="password" autocomplete="new-password"></div>
+            <div class="field gap-top"><label for="facultad">Facultad (opcional)</label>
+              <select id="facultad"><option value="">Selecciona tu facultad</option>{FACULTADES.map((f) => <option>Facultad de {f}</option>)}<option>No pertenezco a la Universidad de Lima</option></select></div>
+            <label class="check gap-top"><input type="checkbox"><span>Acepto los <a href="/terminos">Términos</a> y la <a href="/privacidad">Política de privacidad</a>.</span></label>
+            <button class="btn btn-primary btn-block gap-top" type="submit">Crear cuenta</button>
+          </fieldset>
+        </form>
+        <p class="auth-alt">¿Ya tienes cuenta? <a href="/ingresar">Ingresar</a></p>
+      </div>
+    </div>
+  </div>
+</Base>
